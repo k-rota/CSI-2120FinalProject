@@ -46,7 +46,7 @@ def time_attack(password):
     i = "0123456789"
     n = 0
     #First Iteration
-    while n <= 4:
+    while n <= 9:
         #use timit to measure the time taken to check the password
         time = timeit.repeat(lambda: MeasureTime(password,i), repeat=1000, number=1000)
         #print(min(times))
@@ -61,7 +61,7 @@ def time_attack(password):
     times = [] #Reset times list for the next iteration
     i = "0123456789" #reset i
     n = 0 #reset n
-    while n <= 4:
+    while n <= 9:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
         print(l)
         #use timit to measure the time taken to check the password
@@ -77,7 +77,7 @@ def time_attack(password):
     times = [] #Reset times list for the next iteration
     i = "0123456789" #reset i
     n = 0 #reset n
-    while n <= 4:
+    while n <= 9:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
         print(l)
         #use timit to measure the time taken to check the password
@@ -93,7 +93,7 @@ def time_attack(password):
     times = [] #Reset times list for the next iteration
     i = "0123456789" #reset i
     n = 0 #reset n
-    while n <= 4:
+    while n <= 9:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
         print(l)
         #use timit to measure the time taken to check the password
