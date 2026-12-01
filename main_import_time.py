@@ -80,7 +80,7 @@ def time_attack(password):
     compare(times,guess)
     print(guess)
 
-    #Third Iteration
+    #Fourth Iteration
     times = [] #Reset times list for the next iteration
     i = "01234" #reset i
     n = 0 #reset n
