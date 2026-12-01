@@ -17,7 +17,7 @@ def time_attack(password):
     i = "0000"
     n = 0
     while n <= 4:
-        times = timeit.repeat(lambda: MeasureTime(password,i), repeat=10000, number=10)
+        times = timeit.repeat(lambda: MeasureTime(password,i), repeat=10000, number=1000)
         print(min(times))
         guess.append(min(times))
         n += 1
