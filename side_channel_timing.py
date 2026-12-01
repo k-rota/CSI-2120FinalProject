@@ -1,9 +1,20 @@
-from time import time
+from time import sleep
+from brute_force import enter_pin
 import timeit
+
 #import numpy as np
 #from tracemalloc import start
 
-password = input("Enter a password made of numbers between 0 and 4: ")
+password = input("Enter a 4 digit pin: ")
+
+#adding this to deliberately check and be slow if its right
+def check_password(pin, guess):
+    for position in range(len(pin)):
+        if guess[position] != pin[position]:
+            return False
+        sleep(0.001)
+    return True
+
 
 def MeasureTime(password,i):
     #Test code for timeit 
@@ -98,3 +109,15 @@ time_attack(password)
 #         else:
 #             end = time.perf_counter()  
 #             print("F = Time taken: ", end - start)
+
+
+#-------------------------------------------------------------#
+
+# adding this for my own sake so i understand the code better
+
+import string
+
+enter_pin()
+
+def measure_time(pin, guess, ):
+    total = 0.0 
