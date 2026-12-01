@@ -12,7 +12,6 @@ def MeasureTime(password,i):
     for m in range(4): 
         if i[m] != password[m]:
              return False
-        #sleep(0.001)
     return True
 
 def compare(times,guess): #Compares the time taken to check each character and decides which character is the correct one
@@ -26,6 +25,16 @@ def compare(times,guess): #Compares the time taken to check each character and d
        guess.append("3")
     elif max(times) == times[4]:
         guess.append("4")
+    elif max(times) == times[5]:
+        guess.append("5")
+    elif max(times) == times[6]:
+        guess.append("6")
+    elif max(times) == times[7]:
+        guess.append("7")
+    elif max(times) == times[8]:
+        guess.append("8")
+    elif max(times) == times[9]:
+        guess.append("9")
     else:
         print("Error")
         print(max(times))
@@ -34,7 +43,7 @@ def compare(times,guess): #Compares the time taken to check each character and d
 def time_attack(password):
     times = []
     guess = []
-    i = "01234"
+    i = "0123456789"
     n = 0
     #First Iteration
     while n <= 4:
@@ -50,7 +59,7 @@ def time_attack(password):
 
    #Second Iteration
     times = [] #Reset times list for the next iteration
-    i = "01234" #reset i
+    i = "0123456789" #reset i
     n = 0 #reset n
     while n <= 4:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
@@ -66,7 +75,7 @@ def time_attack(password):
 
     #Third Iteration
     times = [] #Reset times list for the next iteration
-    i = "01234" #reset i
+    i = "0123456789" #reset i
     n = 0 #reset n
     while n <= 4:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
@@ -82,7 +91,7 @@ def time_attack(password):
 
     #Fourth Iteration
     times = [] #Reset times list for the next iteration
-    i = "01234" #reset i
+    i = "0123456789" #reset i
     n = 0 #reset n
     while n <= 4:
         l = "".join(guess) + i #We know the first character. Append to beginning of i to check the 2nd character
