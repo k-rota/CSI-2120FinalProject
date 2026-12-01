@@ -5,7 +5,7 @@ def enter_pin() -> str:
     pin = input("enter a 4-digit pin: ")
     while not (pin.isdigit() and len(pin) == 4):
         print("error, please use 4 digits.")
-        pin = input("enter a 4-digit pin: ")
+        enter_pin()
 
     return pin
 
