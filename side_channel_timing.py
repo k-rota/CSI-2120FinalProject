@@ -1,5 +1,5 @@
 from time import sleep
-#from brute_force import enter_pin
+from brute_force import crack_pin
 import timeit
 
 #import numpy as np
@@ -106,11 +106,21 @@ def time_attack(password):
     print(guess)
 
 
+def main():
+    password = input("Enter a 4 digit pin: ")
+    if len(password) == 4:
+        cpin, btime =  crack_pin(password)
+        print(f"the pin has been cracked:{cpin}. The time to finish takes: {btime} seconds")
+        proceed = input("Would you like to proceed to the side channel timing attack (y/n): ")
+        if proceed == 'y':
+            time_attack(password)
+        else:
+            print("done")
+    else:
+        print("Your pin must be 4 numbers long. Please try again")
+        main()
 
-password = input("Enter a 4 digit pin: ")
-time_attack(password)
-
-
+main()
 # import string
 
 # #enter_pin()

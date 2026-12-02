@@ -40,7 +40,6 @@ def enter_10_pin():
     while not (pin.isdigit() and len(pin) == 10):
         print("error, please use 4 digits.")
         enter_10_pin()
-
     return pin
 
 # pin = enter_4_pin()
@@ -88,6 +87,8 @@ def crack_pin(target_pin):
     end = time.perf_counter()
     if match:
         print("the pin has been cracked: ", cracked_pin, ". time to finish takes:", end - start, "seconds")
+        return cracked_pin, end - start
 
-pin = enter_10_pin()
-crack_pin(pin)
+def main():
+    pin = enter_10_pin()
+    crack_pin(pin)
