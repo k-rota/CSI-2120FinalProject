@@ -56,22 +56,12 @@ def crack_pin(target_pin):
                 for d in string.digits:
                     for e in string.digits:
                         for f in string.digits:
-                            for g in string.digits:
-                                for h in string.digits:
-                                    for i in string.digits:
-                                        for j in string.digits:
-                                            guess = a + b + c + d + e + f + g + h + i + j
-                                            #print(guess)
-                                            if guess == target_pin:
-                                                match = True
-                                                cracked_pin = guess
-                                                break
-                                        if match:
-                                            break        
-                                    if match:
-                                        break
-                                if match:
-                                    break
+                            guess = a + b + c + d + e + f
+                            print(guess)
+                            if guess == target_pin:
+                                match = True
+                                cracked_pin = guess
+                                break
                             if match:
                                 break        
                         if match:
@@ -90,6 +80,6 @@ def crack_pin(target_pin):
         return cracked_pin, end - start
 
 def main():
-    pin = enter_10_pin()
+    pin = enter_6_pin()
     crack_pin(pin)
 main()
