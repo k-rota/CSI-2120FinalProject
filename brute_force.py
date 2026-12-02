@@ -79,8 +79,7 @@ def crack_6_pin(target_pin):
         print("the pin has been cracked: ", cracked_pin, ". time to finish takes:", end - start, "seconds")
         return cracked_pin, end - start
 
-def main():
-    pin4 = enter_4_pin()
-    crack_4_pin(pin4)
-    pin6 = enter_6_pin()
-    crack_6_pin(pin6)
+pin4 = enter_4_pin()
+crack_4_pin(pin4)
+pin6 = enter_6_pin()
+crack_6_pin(pin6)
