@@ -35,11 +35,11 @@ import string
 #     if match:
 #         print("the pin has been cracked: ", cracked_pin, ". time to finish takes:", end - start, "seconds")
 
-def enter_10_pin():
-    pin = input("enter a 10-digit pin: ")
-    while not (pin.isdigit() and len(pin) == 10):
-        print("error, please use 4 digits.")
-        enter_10_pin()
+def enter_6_pin():
+    pin = input("enter a 6-digit pin: ")
+    while not (pin.isdigit() and len(pin) == 6):
+        print("error, please use 6 digits.")
+        enter_6_pin()
     return pin
 
 # pin = enter_4_pin()
@@ -56,22 +56,12 @@ def crack_pin(target_pin):
                 for d in string.digits:
                     for e in string.digits:
                         for f in string.digits:
-                            for g in string.digits:
-                                for h in string.digits:
-                                    for i in string.digits:
-                                        for j in string.digits:
-                                            guess = a + b + c + d + e + f + g + h + i + j
-                                            print(guess)
-                                            if guess == target_pin:
-                                                match = True
-                                                cracked_pin = guess
-                                                break
-                                        if match:
-                                            break        
-                                    if match:
-                                        break
-                                if match:
-                                    break
+                            guess = a + b + c + d + e + f
+                            print(guess)
+                            if guess == target_pin:
+                                match = True
+                                cracked_pin = guess
+                                break
                             if match:
                                 break        
                         if match:
@@ -89,6 +79,5 @@ def crack_pin(target_pin):
         print("the pin has been cracked: ", cracked_pin, ". time to finish takes:", end - start, "seconds")
         return cracked_pin, end - start
 
-def main():
-    pin = enter_10_pin()
-    crack_pin(pin)
+pin = enter_6_pin()
+crack_pin(pin)
