@@ -10,8 +10,8 @@
 
 3. Installation:
 - Open terminal
-- unzip Final_Group6.zip
-- cd Group6
+- unzip Group6_FinalProject.zip
+- cd Group6_FinalProject
 - pip install python
 
 4. Running:
@@ -32,6 +32,7 @@
 - test/      # test cases
 - brute_force.py      #shows the brute force attack for pin length 4 and 6
 - side_channel_attack.py      # shows the side channel attack for pin length 4 and 6
+- main.py       # calls both files functions with 4 and 6 pin length 
 
 7. Notes and limitations:
 - Limiting the number of password attempts in a password completely stops both the brute force attack and the side channel timing attack.
