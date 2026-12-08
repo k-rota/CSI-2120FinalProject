@@ -1,5 +1,5 @@
 # CSI-2120FinalProject
-1. 
+1. Header:
 Group 6 Section 5 Timing Side Channel 
 by Kyle Sierota and Luca Cottone
 
