@@ -1,25 +1,25 @@
 # CSI-2120FinalProject
 1. Header:
-Group 6 Section 5 Timing Side Channel 
-by Kyle Sierota and Luca Cottone
+- Group 6 Section 5 Timing Side Channel 
+- by Kyle Sierota and Luca Cottone
 
-This demonstrates why a timing leak drops password cracking from O(nᵏ) to O(n·k).
+** This demonstrates why a timing leak drops password cracking from O(nᵏ) to O(n·k) **
 
 2. Requirements:
-Python 3.11 with IDE like VS Code 
+- Python 3.11 with IDE like VS Code 
 
 3. Installation:
-Open 
-unzip Final_Group6.zip
-cd Group6
-pip install python
+- Open terminal
+- unzip Final_Group6.zip
+- cd Group6
+- pip install python
 
 4. Running:
-Type: 'python brute_force.py' in VS Code's terminal to run the brute force. Enter a pin and click enter, it will show the time to crack. It will prompt for another pin, this time 6 digits. Enter a pin and watch it run through all of the guesses until it finds the pin. 
-The setup for the side channel timing attack is quite similar, type in: 'side_channel_timing.py' and type in a 4 digit pin to be cracked, then type a 6 digit after that is finished.
+- Type: 'python brute_force.py' in VS Code's terminal to run the brute force. Enter a pin and click enter, it will show the time to crack. It will prompt for another pin, this time 6 digits. Enter a pin and watch it run through all of the guesses until it finds the pin. 
+- The setup for the side channel timing attack is quite similar, type in: 'side_channel_timing.py' and type in a 4 digit pin to be cracked, then type a 6 digit after that is finished.
 
 5. Testing:
-to test, fill this table in while you are running the program to see the results. the brute force tells you how long it took, but the side channel timing attack will require manual counting after running to track the time.
+- to test, fill this table in while you are running the program to see the results. the brute force tells you how long it took, but the side channel timing attack will require manual counting after running to track the time.
 
 | type of attack | n | k | pin | observed pin | correct? | observed time |
 |----------------|---|---|-----|--------------|----------|---------------|
@@ -29,12 +29,12 @@ to test, fill this table in while you are running the program to see the results
 | brute force | 10 | 6 | xxxxxx | xxxxxx | x | x seconds |
 
 6. File structure:
-test/      # test cases
-brute_force.py      #shows the brute force attack for pin length 4 and 6
-side_channel_attack.py      # shows the side channel attack for pin length 4 and 6
+- test/      # test cases
+- brute_force.py      #shows the brute force attack for pin length 4 and 6
+- side_channel_attack.py      # shows the side channel attack for pin length 4 and 6
 
 7. Notes and limitations:
-Limiting the number of password attempts in a password completely stops both the brute force attack and the side channel timing attack.
+- Limiting the number of password attempts in a password completely stops both the brute force attack and the side channel timing attack.
 
 8. AI transparency statement:
 What we used Claude Opus 4.8/5.5 for:
